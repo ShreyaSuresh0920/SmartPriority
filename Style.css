@@ -1,0 +1,151 @@
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f6ff;
+padding:20px;
+}
+
+.title{
+text-align:center;
+font-size:32px;
+color:#4a4aff;
+margin-bottom:5px;
+}
+
+.subtitle{
+text-align:center;
+color:#666;
+margin-bottom:30px;
+}
+
+/* Container Layout */
+
+.container{
+display:flex;
+gap:30px;
+justify-content:center;
+align-items:flex-start;
+flex-wrap:wrap;
+}
+
+/* Cards */
+
+.task-form,
+.task-list{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+width:350px;
+max-width:100%;
+}
+
+.task-form h2,
+.task-list h2{
+text-align:center;
+margin-bottom:15px;
+}
+
+/* Inputs */
+
+input,
+select{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:15px;
+}
+
+/* Button */
+
+.btn{
+width:100%;
+padding:14px;
+background:#4a4aff;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+transition:0.2s;
+}
+
+.btn:hover{
+background:#3737d6;
+}
+
+/* Task Cards */
+
+.task-card{
+background:#fafafa;
+padding:15px;
+margin-top:15px;
+border-radius:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:10px;
+flex-wrap:wrap;
+border-left:6px solid;
+}
+
+.priority-high{
+border-color:#ff4e4e;
+}
+
+.priority-medium{
+border-color:#f7b500;
+}
+
+.priority-low{
+border-color:#4caf50;
+}
+
+.delete-btn{
+background:#ff4e4e;
+color:white;
+border:none;
+padding:8px 14px;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* Mobile Responsive */
+
+@media (max-width:768px){
+
+.container{
+flex-direction:column;
+align-items:center;
+}
+
+.title{
+font-size:26px;
+}
+
+.subtitle{
+font-size:14px;
+}
+
+.task-form,
+.task-list{
+width:100%;
+}
+
+.task-card{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.delete-btn{
+align-self:flex-end;
+}
+
+}

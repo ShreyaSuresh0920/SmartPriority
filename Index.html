@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartPriorities - Intelligent To-Do App</title>
+<link rel="stylesheet" href="Style.css">
+</head>
+<body>
+<h1 class="title">SmartPriorities</h1>
+<p class="subtitle">An Intelligent To-Do App with Auto Priority</p>
+<div class="container">
+    <div class="task-form">
+        <h2>Add Task</h2>
+
+        <input type="text" id="taskName" placeholder="Task name"> <br>
+
+        <label>Deadline:</label>
+        <input type="date" id="taskDeadline"> <br>
+
+        <label>Difficulty (1 - 5):</label>
+        <input type="number" id="taskDifficulty" min="1" max="5"> <br>
+
+        <label>Category:</label>
+        <select id="taskCategory">
+            <option value="Study">Study</option>
+            <option value="Work">Work</option>
+            <option value="Personal">Personal</option>
+        </select> <br>
+        <button class="btn" id="addBtn">Add Task</button>
+        <br>
+
+    </div>
+
+    <div class="task-list">
+        <h2>Your Tasks</h2>
+        <div id="tasks"></div>
+    </div>
+</div>
+
+<script src="Script.js"></script> <br>
+<script>
+document.getElementById("addBtn").addEventListener("click", addTask);
+</script> <br>
+</body>
+</html>
